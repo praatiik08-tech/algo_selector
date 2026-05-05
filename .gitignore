@@ -1,5 +1,6 @@
-venv/
+.idea/
 __pycache__/
 *.pyc
+venv/
 .env
-.idea/
+data/historical_data/
