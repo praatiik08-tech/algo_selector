@@ -1,0 +1,6 @@
+date,entry_time,symbol,trade_type,entry,sl,target,qty,status,exit_price,exit_time,pnl,reason_for_entry,zone_type,trend,rsi,vwap,volume_spike,score,reason_for_exit
+2026-04-01,10:47:28.382723,POWERGRID,BUY,296.6,296.05,297.70000000000005,84,SL HIT,296.05,10:51:15.401093,-46.2,Zone + Trend + VWAP + RSI + Volume,Demand/Supply,Auto,Auto,Auto,Auto,135.0,Stoploss hit
+2026-04-01,10:47:28.997398,PAGEIND,SELL,31440.0,31595.0,31130.0,1,SL HIT,31595.0,10:48:36.082937,-155.0,Zone + Trend + VWAP + RSI + Volume,Demand/Supply,Auto,Auto,Auto,Auto,125.0,Stoploss hit
+2026-04-01,,SAIL,BUY,152.77,151.52,155.27,163,WAITING,,,0.0,Zone + Trend + VWAP + RSI + Volume,Demand/Supply,Auto,Auto,Auto,Auto,125.0,
+2026-04-01,10:47:30.238179,RELIANCE,SELL,1345.7,1352.8,1331.5000000000002,18,SL HIT,1352.8,10:48:36.758218,-127.8,Zone + Trend + VWAP + RSI + Volume,Demand/Supply,Auto,Auto,Auto,Auto,115.0,Stoploss hit
+2026-04-01,10:47:30.940749,UBL,SELL,1552.3,1565.4,1526.0999999999997,16,SL HIT,1565.4,10:48:37.378907,-209.6,Zone + Trend + VWAP + RSI + Volume,Demand/Supply,Auto,Auto,Auto,Auto,115.0,Stoploss hit

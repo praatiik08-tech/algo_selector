@@ -1,0 +1,10 @@
+requests
+pandas
+schedule
+numpy
+scipy
+scikit-learn
+ta
+python-dateutil
+pytz
+websocket-client

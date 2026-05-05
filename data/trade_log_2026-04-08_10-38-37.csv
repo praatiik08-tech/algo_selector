@@ -1,0 +1,2 @@
+date,symbol,trade_type,entry,sl,target,qty,status,entry_price,exit_price,pnl,exit_reason
+2026-04-08,COLPAL,BUY,1849.0,1830.51,1885.98,27,CLOSED,1886.4,1886.6,5.399999999995089,TARGET HIT
